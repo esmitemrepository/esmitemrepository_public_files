@@ -1,0 +1,174 @@
+,Item label,"English 
+translationEnglish 
+translationEnglish 
+translationEnglish 
+translation",Item description,"Additional 
+commentsAdditional 
+commentsAdditional 
+commentsAdditional 
+comments","Response scale 
++ anchoringResponse scale 
++ anchoringResponse scale 
++ anchoringResponse scale 
++ anchoring",,Conditional branching,,Where does this item appear?,,,,,,What populations have the items been used with?,,,,,,,,"Which datasets does 
+this item appear in?Which datasets does 
+this item appear in?Which datasets does 
+this item appear in?Which datasets does 
+this item appear in?","Contact person for each dataset 
++ EmailContact person for each dataset 
++ EmailContact person for each dataset 
++ EmailContact person for each dataset 
++ Email",Are datasets:,,,,Citation(s) for each item/group of items,Adapted from an existing item? (Optional)Adapted from an existing item? (Optional)Adapted from an existing item? (Optional)Adapted from an existing item? (Optional),Reference for existing item (Optional)Reference for existing item (Optional)Reference for existing item (Optional)Reference for existing item (Optional),"How have items been 
+administered (e.g. pen/paper, 
+phone, PalmPilot, etc)How have items been 
+administered (e.g. pen/paper, 
+phone, PalmPilot, etc)How have items been 
+administered (e.g. pen/paper, 
+phone, PalmPilot, etc)How have items been 
+administered (e.g. pen/paper, 
+phone, PalmPilot, etc)","How long after the 
+beep could begin filling out the item?How long after the 
+beep could begin filling out the item?How long after the 
+beep could begin filling out the item?How long after the 
+beep could begin filling out the item?",Psychometrics (optional)Psychometrics (optional)Psychometrics (optional)Psychometrics (optional),,Remarks (optional)Remarks (optional)Remarks (optional)Remarks (optional),,,
+,,,,,Discrete,VAS,"Is presentation of this item conditional upon an answer to a previous item? If so, which item and what is the required response for presentation?",,Beep-level,,"Morning 
+questionnaireMorning 
+questionnaireMorning 
+questionnaireMorning 
+questionnaire","Evening 
+questionnaireEvening 
+questionnaireEvening 
+questionnaireEvening 
+questionnaire","Event-
+contingentEvent-
+contingentEvent-
+contingentEvent-
+contingent","Other (please 
+describe)Other (please 
+describe)Other (please 
+describe)Other (please 
+describe)",Children,Adolescents,Adults,Older adults/elderly ,General population,"Clinical sample 
+- outpatientClinical sample 
+- outpatientClinical sample 
+- outpatientClinical sample 
+- outpatient","Clinical sample 
+- inpatientsClinical sample 
+- inpatientsClinical sample 
+- inpatientsClinical sample 
+- inpatients","If clinical sample, 
+which?If clinical sample, 
+which?If clinical sample, 
+which?If clinical sample, 
+which?",,"Please include contact details 
+of person(s) who most likely 
+could be contacted years laterPlease include contact details 
+of person(s) who most likely 
+could be contacted years laterPlease include contact details 
+of person(s) who most likely 
+could be contacted years laterPlease include contact details 
+of person(s) who most likely 
+could be contacted years later","Publicly available 
+(open source)Publicly available 
+(open source)Publicly available 
+(open source)Publicly available 
+(open source)","If publicly available, 
+add link / contact emailIf publicly available, 
+add link / contact emailIf publicly available, 
+add link / contact emailIf publicly available, 
+add link / contact email","Available upon request 
+(add contact email)Available upon request 
+(add contact email)Available upon request 
+(add contact email)Available upon request 
+(add contact email)","Closed (e.g. 
+unable to be 
+shared)Closed (e.g. 
+unable to be 
+shared)Closed (e.g. 
+unable to be 
+shared)Closed (e.g. 
+unable to be 
+shared)","Please fill out which paper should get cited 
+for each item/group of items (i.e. the paper of record 
+for those items. Please check with PI of that study!)Please fill out which paper should get cited 
+for each item/group of items (i.e. the paper of record 
+for those items. Please check with PI of that study!)Please fill out which paper should get cited 
+for each item/group of items (i.e. the paper of record 
+for those items. Please check with PI of that study!)Please fill out which paper should get cited 
+for each item/group of items (i.e. the paper of record 
+for those items. Please check with PI of that study!)",Is this item and/or response options adapted from an existing item?,"Please fill out the reference for the existing, i.e. the original item from which your item is adapted.",,,Item reliability,Item validity,Item development,Item use/administration ,Instructions for participants (regarding this item) ,Other
+,,,,,,,This item is branched from…,Required response,,"If beep-level, how many beeps per day",,,,,,,,,,,,,,,,,,,,,,,,"It may be the case that realiability/validity has been calculated for a group of items, rather than individually. If so, please indicate this in the remarks section.",,Here you can tell us any additional information regarding how the item was developed.,"How has this item been used, administered?",Do participants receive or need any specific instructions about this item?,Anything else!
+Example,Ik voel me verdrietig,I feel sad,Mood item,n.a.,"1-7 (also add available 
+labels for all scores)1-7 (also add available 
+labels for all scores)1-7 (also add available 
+labels for all scores)1-7 (also add available 
+labels for all scores)",n.a.,Ik voel me gestresst,"Score greater than 2 (scale 1 - 7, 1 = not at all - 7 = very much)",,"GROUP: 10
+SIGMA: 8GROUP: 10
+SIGMA: 8GROUP: 10
+SIGMA: 8GROUP: 10
+SIGMA: 8",,,,,,YES,YES,NO,YES,YES,YES,"Subclinical depression, Major depression, psychosis","GROUP, SIGMA, etc","GROUP: Inez Myin-Germeys, email
+SIGMA: Olivia Kirtley, emailGROUP: Inez Myin-Germeys, email
+SIGMA: Olivia Kirtley, emailGROUP: Inez Myin-Germeys, email
+SIGMA: Olivia Kirtley, emailGROUP: Inez Myin-Germeys, email
+SIGMA: Olivia Kirtley, email","GROUP, ...",https://etcetc,"SIGMA, email",n.a.,"GROUP: Germeys et al 2005 [title of paper][journal]
+SIGMA: etcGROUP: Germeys et al 2005 [title of paper][journal]
+SIGMA: etcGROUP: Germeys et al 2005 [title of paper][journal]
+SIGMA: etcGROUP: Germeys et al 2005 [title of paper][journal]
+SIGMA: etc",EXAMPLE: The response scale for this item was adapted from the original 1 - 5 scale.,"EXAMPLE: [Authors, year, title, journal]","Paper/pen, dedicated device, phone","GROUP: 15 minutes 
+SIGMA: 12 minutesGROUP: 15 minutes 
+SIGMA: 12 minutesGROUP: 15 minutes 
+SIGMA: 12 minutesGROUP: 15 minutes 
+SIGMA: 12 minutes",,,"EXAMPLE: We conducted focus groups to develop initial items, then revised them after piloting.","EXAMPLE: This item is used with items X, Y, & Z as an index of negative affect.","EXAMPLE: This item may require additional explanation, such as: ""This item refers to your mood before the beep, not your reaction to the beep.""",Low variability. Strong floor effect. 
+,Ik voel me vrolijk,I feel cheerful,Positive mood ,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me geïrriteerd,I feel irritated,Negative mood,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"This item may require additional explanation, such as: ""This item refers to your mood before the beep, not your reaction to the beep.""",
+,Ik voel me angstig,I feel anxious,Negative mood,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me tevreden,I feel satisfied,Positive mood ,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me onzeker,I feel insecure,Negative mood,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me enzaam,I feel lonely,Negative mood,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me schuldig,I feel guilty,Negative mood,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me onstpannen,I feel relaxed,Positive mood ,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me wantrouwig,I feel suspicious,Psychotic symptom,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"With adolescents this item may require additonal explanation, such as: ""This item means that you have the feeling that you can't trust the people around you.""",
+,Ik voel me verdrietig,I feel sad,Negative mood,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me gestrest ,I feel stressed,Negative mood,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me rusteloos,I feel restless,Negative mood,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"With adolescents this item may require additonal explanation such as: ""This item refers to the feeling that you can't sit still.""",
+,Over het algemeen gezien voel ik me nu goed,In general I feel well at the moment,Positive mood ,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik kan me goed concentreren,I can concentrate well,Concentration,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me zeker van mezelf,I feel self-confident,Confidence,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik kan mezelf zijn,I can be myself,Identity,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik twijfel wie ik ben,I doubt who I am,Identity,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik weet waar ik voor sta,I know what I stand for,Identity,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"With adolescents this item may require additional explanation such as: ""This item is about your values, and not about physical position.""",
+,Met wie ben ik?,Who is with me?,Social context,,Familie thuis (gezin) - andere familie (other family) - vriend(en) (friends) - andere leeftijdsgenoten (other peers) - leraar (teacher) - onbekende mensen (unknown people/others) - niemand (nobody),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,Participants may interpret this item in multiple ways. The item refers to the physical presence of other people.,
+,Ik vind het fijn om alleen te zijn,I find being alone pleasant,Experience of being alone,,1 (not at all) - 7 (very much),,Met wie ben ik? (Who is with me?),Niemand (Nobody),,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik wil alleen zijn,I want to be alone,Experience of being alone,,1 (not at all) - 7 (very much),,Met wie ben ik? (Who is with me?),Niemand (Nobody),,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me buitengesloten,I feel an outsider,Experience of being alone,,1 (not at all) - 7 (very much),,Met wie ben ik? (Who is with me?),Niemand (Nobody),,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik wil liever met anderen zijn,I prefer to have company,Experience of being alone,,1 (not at all) - 7 (very much),,Met wie ben ik? (Who is with me?),Niemand (Nobody),,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,"We zijn samen iets aan het doen (praten, leren, gamen, etc.) ","We are doing something together (talking, studying, playing etc.)",Experience of social context when in company,,1 (not at all) - 7 (very much),,Met wie ben ik? (Who is with me?),"Any of the following, or multiple: Familie thuis (gezin) - andere familie (other family) - vriend(en) (friends) - andere leeftijdsgenoten (other peers) - leraar (teacher) - onbekende mensen (unknown people/others)",,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me op mijn gemak in dit gezelschap,I feel comfortable in this company,Experience of social context when in company,,1 (not at all) - 7 (very much),,Met wie ben ik? (Who is with me?),"Any of the following, or multiple: Familie thuis (gezin) - andere familie (other family) - vriend(en) (friends) - andere leeftijdsgenoten (other peers) - leraar (teacher) - onbekende mensen (unknown people/others)",,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me gewaardeerd door dit gezelschap,I feel valued in this company,Experience of social context when in company,,1 (not at all) - 7 (very much),,Met wie ben ik? (Who is with me?),"Any of the following, or multiple: Familie thuis (gezin) - andere familie (other family) - vriend(en) (friends) - andere leeftijdsgenoten (other peers) - leraar (teacher) - onbekende mensen (unknown people/others)",,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik hoor erbij,I belong ,Experience of social context when in company,,1 (not at all) - 7 (very much),,Met wie ben ik? (Who is with me?),"Any of the following, or multiple: Familie thuis (gezin) - andere familie (other family) - vriend(en) (friends) - andere leeftijdsgenoten (other peers) - leraar (teacher) - onbekende mensen (unknown people/others)",,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik zou liever alleen zijn,I would rather be alone,Experience of social context when in company,,1 (not at all) - 7 (very much),,Met wie ben ik? (Who is with me?),"Any of the following, or multiple: Familie thuis (gezin) - andere familie (other family) - vriend(en) (friends) - andere leeftijdsgenoten (other peers) - leraar (teacher) - onbekende mensen (unknown people/others)",,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik ben virtueel in contact met anderen,I am in contact with others online,Social context,,Yes - No,,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"Participants may interpret this item in multiple ways. This item requires additional explanation, such as: ""This item refers to interacting with someone who is not physically there, through an electronic device, such chatting on whatsapp on your phone or online gaming.""",
+,We zijn samen iets aan het doen,We are doing something together,Experience of social context when in virtual company,,1 (not at all) - 7 (very much),,Ik ben virtueel in contact met anderen (I am in contact with others online),Yes,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me op mijn gemak in dit gezelschap,I feel comfortable in this company,Experience of social context when in virtual company,,1 (not at all) - 7 (very much),,Ik ben virtueel in contact met anderen (I am in contact with others online),Yes,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me gewaardeerd door dit gezelschap,I feel valued in this company,Experience of social context when in virtual company,,1 (not at all) - 7 (very much),,Ik ben virtueel in contact met anderen (I am in contact with others online),Yes,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik hoor erbij,I belong with the people I am interacting with,Experience of social context when in virtual company,,1 (not at all) - 7 (very much),,Ik ben virtueel in contact met anderen (I am in contact with others online),Yes,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik zou graag virtueel in contact zijn met anderen,I would like to be in virtual contact with others,Experience of being alone and not interacting with others virtually,,1 (not at all) - 7 (very much),,Ik ben virtueel in contact met anderen (I am in contact with others online),No,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Hier heb ik zelf voor gekozen,This is my choice,Experience of being alone and not interacting with others virtually,,1 (not at all) - 7 (very much),,Ik ben virtueel in contact met anderen (I am in contact with others online),No,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me buitengesloten,I feel like an outsider,Experience of being alone and not interacting with others virtually,,1 (not at all) - 7 (very much),,Ik ben virtueel in contact met anderen (I am in contact with others online),No,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Wat ben je aan het doen,What are you doing?,Physical context,,"vrije tijd actief (sporten, uitgaan) (leisure active) – vrije tijd passief (tv kijken, lezen) (leisure passive) – school/werk (school/job) – huishoudelijke taken (chores) - onderweg (on my way) - persoonlijke hygiene (wassen/tanden poetsen/aankleden) (personal hygiene) - iets anders (other) - niets (nothing) ",,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Dit vind ik leuk,I like this activity,Experience of physical context,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"This item may require additional explanation, such as: ""This item refers to what you were doing before the moment of the beep. It does not refer to your experience answering these questions.""",
+,Ik zou liever iets anders te doen,I would rather do something else,Experience of physical context,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"This item may require additional explanation, such as: ""This item refers to what you were doing before the moment of the beep. It does not refer to your experience answering these questions.""",
+,Dit is moelijk voor mij,This is difficult for me,Experience of physical context,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"This item may require additional explanation, such as: ""This item refers to what you were doing before the moment of the beep. It does not refer to your experience answering these questions.""",
+,Ik kan dit goed,I am good at this,Experience of physical context,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"This item may require additional explanation, such as: ""This item refers to what you were doing before the moment of the beep. It does not refer to your experience answering these questions.""",
+,Ik ben actief bezig,I am actively engaged,Experience of physical context,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,"This item may require additional explanation, such as: ""This item refers to what you were doing before the moment of the beep. It does not refer to your experience answering these questions. This item can refer to being mentally engaged or physically engaged.""",
+,Waar ben je?,Where are you?,Physical context,,op school (at school) - thuis (at home) - bij vriend(en) (at friends’ place) - bij andere familie dan thuis (other family than home) - op de fiets/in de auto/in de bus/in de trein (public transport) - ergens anders binnen (other indoors) – ergens anders buiten (other outdoors),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik ben moe,I am tired,Physiological state,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,"Maes, I., Delespaul, P. A., Peters, M. L., White, M. P., van Horn, Y., Schruers, K., ... & Joore, M. A. (2013). Measuring health-related quality of life by experiences: the experience sampling method.",,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik heb honger,I am hungry,Physiological state,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,"Collip, D., Nicolson, N. A., Lardinois, M., Lataster, T., van Os, J., & Myin-Germeys, I. (2011). Daily cortisol, stress reactivity and psychotic experiences in individuals at above average genetic risk for psychosis. Psychol Med, 41(11), 2305-2315. doi:10.1017/s0033291711000602",,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik voel me niet lekker,I feel physically unwell,Physiological state,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Ik heb pijn,I am in pain,Physiological state,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,"Maes, I., Delespaul, P. A., Peters, M. L., White, M. P., van Horn, Y., Schruers, K., ... & Joore, M. A. (2013). Measuring health-related quality of life by experiences: the experience sampling method.",,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Sinds de vorige beep: Heb je eraan gedach om jezelf te verwonden,Since the previous beep: Have you considered harming yourself?,Suicidal ideation / self-harm,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,In welke mate had je tijdens deze gedachten over zelfverwonding de wens om je leven te beëindigen? ,"During these self-harm thoughts, how much did you wish to end your life?",Suicidal ideation / self-harm,,1 (not at all) - 7 (very much),,Sinds de vorige beep: Heb je eraan gedacht om jezelf te verwonden? (Have you considered harming yourself?),"Score greater than 2 (scale 1-7, 1 = not at all, 7 = very much)",,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,"Heb je hiernaar gehandeld door jezelf opzettelijk te verwonden, pijn te doen of te vergiftigen?","Have you actually harmed yourself on purpose by injuring yourself, hurting yourself, or poisoning yourself?",Suicidal ideation / self-harm,,Yes - No,,Sinds de vorige beep: Heb je eraan gedacht om jezelf te verwonden? (Have you considered harming yourself?),"Score greater than 2 (scale 1-7, 1 = not at all, 7 = very much)",,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Sinds de vorige beep heb ik het volgende gebruikt,Since the last beep I’ve used,Substance use,,niets (nothing); medicatie (medication); alcohol (alcohol); sigaretten (cigarettes); cannabis (cannabis); andere drugs (other drugs),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Deze beep stoorde me,This beep disturbed me,Disturbance,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,This beep is the last beep of the questionnaire.
+,Denk aan de belangrijkste situatie voor jou in de komende 2 uur: Hoeveel zin heb je in deze situatie?,Think about the most important situation for you in the next 2 hours: How much are you looking forward to this situation?,Anticipation of pleasure,,1 (not at all) - 7 (very much),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
+,Denk aan de belangrijkste situatie voor jou in de komende 2 uur: Deze situatie hoort bij de categorie:,Think about the most important situation for you in the next 2 hours: This situation belongs tot he following category:,Anticipation of pleasure,,lichamelijke inspanning (physical activity) – school/werk (school/job) – actieve ontspanning (active relaxation) – passieve ontspanning (passive relaxation) – slapen (sleeping) – iets anders (something else) – eten/drinken (eating/drinking) – niets (nothing),,,,,10,,,,,,YES,,,,,,,SIGMA,"SIGMA: Olivia Kirtley, olivia.kirtley@kuleuven.be",,,,,,,,"phone (study phone given by researchers for the ESM period, not participant's own phone), using MobileQ app",The participant has 90 seconds to begin responding to the questionnaire. ,,,,,,
